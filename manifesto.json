@@ -1,0 +1,17 @@
+{
+  "formato": 1,
+  "versao": "0.1.0",
+  "notas": {
+    "pt": "Primeira versão pública do FB27, mod gratuito de futebol brasileiro para o FIFA 14.",
+    "en": "First public release of FB27, a free Brazilian football mod for FIFA 14.",
+    "es": "Primera versión pública de FB27, mod gratuito de fútbol brasileño para FIFA 14."
+  },
+  "launcher": {
+    "versao": "0.1.0",
+    "pagina": "https://github.com/FifaFBMod/FB27-LAUNCHER/releases"
+  },
+  "discord": "https://discord.gg/HRBd222F2",
+  "arquivos": [],
+  "remover": [],
+  "patches": []
+}

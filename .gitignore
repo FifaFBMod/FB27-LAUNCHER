@@ -1,0 +1,6 @@
+obj/
+dist/
+*.exe
+*.dll
+*.pem.priv
+*PRIVADA*
