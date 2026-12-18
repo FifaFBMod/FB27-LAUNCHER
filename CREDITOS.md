@@ -12,3 +12,5 @@ Quem adicionar um nome aqui atualiza os dois.
 - **Willian Santos TV** — hino do Anápolis. https://www.youtube.com/@williansantostvoficial
 - **Kaique Santana** — hino do Botafogo-PB.
 - **kasan** — hinos do Brusque e do Novorizontino.
+
+## Testers

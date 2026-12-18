@@ -90,6 +90,8 @@ Dúvidas, bugs e sugestões: **[Discord do FB27](https://discord.gg/HRBd222F2)**
 - **Kaique Santana**: hino do Botafogo-PB.
 - **kasan**: hinos do Brusque e do Novorizontino.
 
+**Testers**
+
 ## Código
 
 | Pasta | O que é |
