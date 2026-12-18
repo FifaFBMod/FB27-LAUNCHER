@@ -1,0 +1,25 @@
+{
+  "formato": 1,
+  "versao": "0.1.1",
+  "notas": {
+    "pt": "FB27 0.1.1 (teste de atualização): o VAR passa a vir ligado. Veja em Vídeo / Experimental. \"Voltar à anterior\" desliga de novo.",
+    "en": "FB27 0.1.1 (update test): VAR is now on. See Display / Experimental. \"Roll back\" turns it off again.",
+    "es": "FB27 0.1.1 (prueba de actualización): el VAR viene activado. Míralo en Vídeo / Experimental. \"Volver atrás\" lo desactiva."
+  },
+  "launcher": {
+    "versao": "0.1.0",
+    "pagina": "https://github.com/FifaFBMod/FB27-LAUNCHER/releases"
+  },
+  "arquivos": [
+    {
+      "caminho": "mods/FB27_CORE/plugins/FB27Rules.ini",
+      "sha256": "2E7BADF3646DBFB4CAA446C8FB0E3DF6111E1A6AE77CC488634CFBE02CD50683",
+      "bytes": 13081,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/FB27Rules.ini"
+      ]
+    }
+  ],
+  "remover": [],
+  "patches": []
+}
