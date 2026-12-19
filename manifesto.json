@@ -1,17 +1,74 @@
 {
   "formato": 1,
-  "versao": "0.1.0",
+  "versao": "0.1.1",
   "notas": {
-    "pt": "Primeira versão pública do FB27, mod gratuito de futebol brasileiro para o FIFA 14.",
-    "en": "First public release of FB27, a free Brazilian football mod for FIFA 14.",
-    "es": "Primera versión pública de FB27, mod gratuito de fútbol brasileño para FIFA 14."
+    "pt": "FB27 0.1.1: Mundial Intercontinental com jogo único e pênaltis no empate; Brasileirão com 38 rodadas sem jogo em data FIFA; banco de reservas correto no Gerenciamento do time; cursor não pula mais jogador lesionado; menu de elenco na partida certo para mandante e visitante; caixas de texto vazias não somem; proposta de contrato sem 'Enviando' falso; correção de travamento por falta de memória de streaming.",
+    "en": "FB27 0.1.1: Intercontinental Cup as single match with penalties; league with 38 rounds and no games on FIFA dates; correct bench in Team Management; cursor no longer skips injured players; in-match squad menu fixed for home and away; empty text boxes no longer disappear; contract offer without false 'Sending'; fix for a streaming-memory crash.",
+    "es": "FB27 0.1.1: Intercontinental a partido único con penales; liga de 38 fechas sin partidos en fecha FIFA; banquillo correcto en Gestión del equipo; el cursor ya no salta jugadores lesionados; menú de plantilla en el partido corregido para local y visitante; las cajas de texto vacías ya no desaparecen; oferta de contrato sin 'Enviando' falso; corrección de un cierre por memoria de streaming."
   },
   "launcher": {
     "versao": "0.1.0",
     "pagina": "https://github.com/FifaFBMod/FB27-LAUNCHER/releases"
   },
   "discord": "https://discord.gg/HRBd222F2",
-  "arquivos": [],
+  "arquivos": [
+    {
+      "caminho": "mods/FB27_COMPETITIONS/dlc/dlc_FootballCompEng/dlc/FootballCompEng/data/compdata/advancement.txt",
+      "sha256": "56BC641C3A735A9D5D1A53C60A8AF094BE55500FA707130E0A8F8CD4BEBA6E82",
+      "bytes": 64629,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/advancement.txt"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_COMPETITIONS/dlc/dlc_FootballCompEng/dlc/FootballCompEng/data/compdata/schedule.txt",
+      "sha256": "A6351B05C6D70324D74451FA85A92DE33CAB2EAE883238205EA1AC1D467A8D49",
+      "bytes": 94551,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/schedule.txt"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_COMPETITIONS/dlc/dlc_FootballCompEng/dlc/FootballCompEng/data/compdata/settings.txt",
+      "sha256": "18F46DF217EB9DA027C92DE25E941AE5B5CF95E2B309F64F32DA68DF541F53B3",
+      "bytes": 127156,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/settings.txt"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_COMPETITIONS/dlc/dlc_FootballCompEng/dlc/FootballCompEng/data/compdata/tasks.txt",
+      "sha256": "C8F1E386241D3D936675D9EFCAB62307FDCA3E65DAC814EBBE017CBC18B0A63C",
+      "bytes": 52886,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/tasks.txt"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_CORE/plugins/FB27Career.asi",
+      "sha256": "A0DCEE0D35DCC23D965F0507E00DC9E0F638E240BCE9D891CC76111706686E6C",
+      "bytes": 9570304,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/FB27Career.asi"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_CORE/plugins/FBCore.asi",
+      "sha256": "3CE67E04B29CD6BF0F7C65447DB442FCCEDED6F221F47E203F12AE85BBB3E9CF",
+      "bytes": 157184,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/FBCore.asi"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_GFX/data/ui/game/fw/powpatchframework.big",
+      "sha256": "7E1CF209D52D0A6F49A390D74FE66020EDFEF19CF68476F4E469212324A5EDF2",
+      "bytes": 327360,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/powpatchframework.big"
+      ]
+    }
+  ],
   "remover": [],
   "patches": []
 }
