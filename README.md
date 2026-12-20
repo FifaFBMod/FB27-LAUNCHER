@@ -157,7 +157,7 @@ Abra o FB27 pelo launcher. Ele confere os arquivos do jogo que o mod precisa e r
 | `manifesto.json` + `.sig` | Atualização atual, assinada (Ed25519) |
 | `fb27-assinatura-PUBLICA.pem` | Chave pública que confere as assinaturas |
 
-**Se tiver interesse em ajudar o FB27:** [apoia.se](APOIA_SE_LINK). O apoio não é obrigatório, só se você quiser.
+**Se tiver interesse em ajudar o FB27:** [apoia.se](https://apoia.se/fb27). O apoio não é obrigatório, só se você quiser.
 
 ---
 
@@ -278,7 +278,7 @@ Open FB27 from the launcher. It checks the game files the mod needs and restores
 ### Credits
 See the [list above](#créditos).
 
-**If you'd like to help FB27:** [apoia.se](APOIA_SE_LINK). Support is not required, only if you want to.
+**If you'd like to help FB27:** [apoia.se](https://apoia.se/fb27). Support is not required, only if you want to.
 
 ---
 
@@ -399,4 +399,4 @@ Abre FB27 desde el launcher. Revisa los archivos del juego que el mod necesita y
 ### Créditos
 Mira la [lista de arriba](#créditos).
 
-**Si te interesa ayudar a FB27:** [apoia.se](APOIA_SE_LINK). El apoyo no es obligatorio, solo si quieres.
+**Si te interesa ayudar a FB27:** [apoia.se](https://apoia.se/fb27). El apoyo no es obligatorio, solo si quieres.
