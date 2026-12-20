@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36603443/README.md)
 <div align="center">
 
 # FB27 · Futebol Brasileiro 27
