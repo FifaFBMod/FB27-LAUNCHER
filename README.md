@@ -137,6 +137,7 @@ Abra o FB27 pelo launcher. Ele confere os arquivos do jogo que o mod precisa e r
 
 **Ferramentas**
 - **Dmitri**: FIFA 14 Plugin Loader, sem o qual o FB27 não existiria. [soccergaming.com](https://soccergaming.com/forums/threads/fifa-14-plugin-loader.6475285/)
+- **Rinaldo**: ferramenta que edita os arquivos SBS.
 
 **Hinos**
 - **vklhinos**: ripou e limpou alguns dos hinos oficiais da Globo. [YouTube](https://www.youtube.com/@vklhinos)
