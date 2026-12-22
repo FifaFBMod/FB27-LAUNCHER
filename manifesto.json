@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "0.1.1",
+  "versao": "0.1.2",
   "notas": {
-    "pt": "FB27 0.1.1: Mundial Intercontinental com jogo único e pênaltis no empate; Brasileirão com 38 rodadas sem jogo em data FIFA; banco de reservas correto no Gerenciamento do time; cursor não pula mais jogador lesionado; menu de elenco na partida certo para mandante e visitante; caixas de texto vazias não somem; proposta de contrato sem 'Enviando' falso; correção de travamento por falta de memória de streaming.",
-    "en": "FB27 0.1.1: Intercontinental Cup as single match with penalties; league with 38 rounds and no games on FIFA dates; correct bench in Team Management; cursor no longer skips injured players; in-match squad menu fixed for home and away; empty text boxes no longer disappear; contract offer without false 'Sending'; fix for a streaming-memory crash.",
-    "es": "FB27 0.1.1: Intercontinental a partido único con penales; liga de 38 fechas sin partidos en fecha FIFA; banquillo correcto en Gestión del equipo; el cursor ya no salta jugadores lesionados; menú de plantilla en el partido corregido para local y visitante; las cajas de texto vacías ya no desaparecen; oferta de contrato sin 'Enviando' falso; corrección de un cierre por memoria de streaming."
+    "pt": "FB27 0.1.2: melhora a abertura dos arquivos do mod quando outro programa interfere, caso em que a seleção de idioma aparecia sem as bandeiras. Se ainda não funcionar, o jogo mostra um aviso.",
+    "en": "FB27 0.1.2: better loading of the mod files when another program interferes, which could leave the language screen without flags. If it still fails, the game shows a message.",
+    "es": "FB27 0.1.2: mejora la apertura de los archivos del mod cuando otro programa interfiere, caso en que la selección de idioma aparecía sin banderas. Si aún no funciona, el juego muestra un aviso."
   },
   "launcher": {
     "versao": "0.1.0",
@@ -66,6 +66,14 @@
       "bytes": 327360,
       "mirrors": [
         "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.1/powpatchframework.big"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_CORE/plugins/0FB27Pak.asi",
+      "sha256": "3AC352082BE6E00DD1EF3ABB1A00A53208217114095A970A0E081F1D83A02043",
+      "bytes": 208896,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.2/0FB27Pak.asi"
       ]
     }
   ],
