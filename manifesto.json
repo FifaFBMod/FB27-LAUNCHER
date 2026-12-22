@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "0.1.2",
+  "versao": "0.1.3",
   "notas": {
-    "pt": "FB27 0.1.2: melhora a abertura dos arquivos do mod quando outro programa interfere, caso em que a seleção de idioma aparecia sem as bandeiras. Se ainda não funcionar, o jogo mostra um aviso.",
-    "en": "FB27 0.1.2: better loading of the mod files when another program interferes, which could leave the language screen without flags. If it still fails, the game shows a message.",
-    "es": "FB27 0.1.2: mejora la apertura de los archivos del mod cuando otro programa interfiere, caso en que la selección de idioma aparecía sin banderas. Si aún no funciona, el juego muestra un aviso."
+    "pt": "FB27 0.1.3: corrige um caso em que o jogo fechava sozinho na abertura, logo depois da imagem do Messi.",
+    "en": "FB27 0.1.3: fixes a case where the game closed by itself at startup, right after the Messi image.",
+    "es": "FB27 0.1.3: corrige un caso en que el juego se cerraba solo al abrirse, justo después de la imagen de Messi."
   },
   "launcher": {
     "versao": "0.1.0",
@@ -74,6 +74,14 @@
       "bytes": 208896,
       "mirrors": [
         "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.2/0FB27Pak.asi"
+      ]
+    },
+    {
+      "caminho": "mods/FB27_CORE/plugins/FB27Match.asi",
+      "sha256": "6EF1C8FD499A5164A920C3597DCF80EEF6EAB658AD6222849F4D74EFF312C188",
+      "bytes": 6710272,
+      "mirrors": [
+        "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/download/v0.1.3/FB27Match.asi"
       ]
     }
   ],
