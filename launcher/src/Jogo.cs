@@ -1,4 +1,4 @@
-// Onde está o jogo, se está aberto, e as opções do fifasetup.ini (mesmas chaves e valores do fifaconfig da EA).
+﻿// Onde está o jogo, se está aberto, e as opções do fifasetup.ini (mesmas chaves e valores do fifaconfig da EA).
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -18,7 +18,28 @@ namespace FB27Launcher
             string aqui = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
             foreach (var p in new[] { aqui, Path.Combine(aqui, "Game"), Path.GetDirectoryName(aqui) ?? aqui })
                 if (File.Exists(Path.Combine(p, "fifa14.exe"))) { Pasta = p; return true; }
+            // aberto de outra pasta: o jogador escolhe. O launcher não procura no registro nem nos discos, para nunca mexer em outro FIFA 14.
             return false;
+        }
+
+        public static bool TemMod(string game)
+        {
+            try { string s = FB27Instalador.Motor.Situacao(game); if (s != null) return s == "instalado"; } catch (Exception) { }
+            return Directory.Exists(Path.Combine(game, @"mods\FB27_CORE"));
+        }
+
+        /// Documentos\FIFA 14 (saves e fifasetup.ini).
+        public static string Documentos
+        {
+            get
+            {
+#if TESTE
+                string t = Environment.GetEnvironmentVariable("FB27_TESTE_DOCS"); if (!string.IsNullOrEmpty(t)) return t;
+                throw new InvalidOperationException("teste sem FB27_TESTE_DOCS: nunca usar os Documentos de verdade");
+#else
+                return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), "FIFA 14");
+#endif
+            }
         }
 
         public static string Em(string rel) { return Path.Combine(Pasta, rel.Replace('/', '\\')); }
@@ -34,16 +55,26 @@ namespace FB27Launcher
 #endif
         }
 
+        /// O launcher está na pasta do jogo (na Game ou ao lado dela)? Aberto de outra pasta, ele só achou o jogo.
+        public static bool LauncherDentro
+        {
+            get
+            {
+                string aqui = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
+                return Pasta != null && (aqui.Equals(Pasta, StringComparison.OrdinalIgnoreCase) || aqui.Equals(Path.GetDirectoryName(Pasta), StringComparison.OrdinalIgnoreCase));
+            }
+        }
+
+        public static string Escolhido() { string e = Config.Ler("jogo", "executavel", "").Trim().Trim('"'); return e != "" ? e : Config.Ler("Launcher", "Executavel", "").Trim().Trim('"'); }
+        public static string Caminho(string exe) { return Path.IsPathRooted(exe) ? exe : Em(exe); }
+
         public static void Jogar()
         {
             // Abre o jogo que o jogador já tem (como a Origin faz): o fifa14.exe da pasta Game.
             // Quem usa outro executável escolhe em FB27Launcher.ini: [jogo] executavel= (relativo à pasta Game ou absoluto)
             // e argumentos=. Vazio ou sem o .ini: fifa14.exe. Também vale o antigo [Launcher] Executavel=.
-            string exe = Config.Ler("jogo", "executavel", "").Trim().Trim('"');
-            if (exe == "") exe = Config.Ler("Launcher", "Executavel", "").Trim().Trim('"');
-            if (exe == "") exe = "fifa14.exe";
-            string cam = Path.IsPathRooted(exe) ? exe : Em(exe);
-            if (!File.Exists(cam)) throw new FileNotFoundException(Textos.Tx("exe_ausente") + "\n" + cam + "\n\n" + Textos.Tx("exe_ini"));
+            string exe = Escolhido(), cam = Caminho(exe == "" ? "fifa14.exe" : exe);
+            if (!File.Exists(cam)) throw new FileNotFoundException(Textos.F("O executável escolhido não existe: {0}. Corrija [jogo] executavel= no FB27Launcher.ini, na pasta Game.", cam));
             var psi = new ProcessStartInfo(cam) { WorkingDirectory = Pasta, UseShellExecute = true, Arguments = Config.Ler("jogo", "argumentos", "").Trim() };
             Process.Start(psi);
         }
@@ -54,20 +85,23 @@ namespace FB27Launcher
     {
         [DllImport("kernel32", CharSet = CharSet.Unicode)] static extern int GetPrivateProfileString(string s, string k, string d, StringBuilder r, int n, string f);
         [DllImport("kernel32", CharSet = CharSet.Unicode)] static extern bool WritePrivateProfileString(string s, string k, string v, string f);
-        static string Arquivo { get { return Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "FB27Launcher.ini"); } }
-        public static string Ler(string s, string k, string d) { var b = new StringBuilder(512); GetPrivateProfileString(s, k, d, b, 512, Arquivo); return b.ToString(); }
-        public static void Gravar(string s, string k, string v) { WritePrivateProfileString(s, k, v, Arquivo); }
-
-        // .ini dos plugins (formato [secao] chave=valor)
-        public static string LerIni(string arq, string s, string k, string d) { var b = new StringBuilder(512); GetPrivateProfileString(s, k, d, b, 512, arq); return b.ToString(); }
-        public static bool GravarIni(string arq, string s, string k, string v) { return WritePrivateProfileString(s, k, v, arq); }
+        static string Arquivo { get { return Path.Combine(Jogo.Pasta, "FB27Launcher.ini"); } }
+        public static string Ler(string s, string k, string d) { string m; if (memoria.TryGetValue(s + "|" + k, out m)) return m; if (Jogo.Pasta == null) return d; var b = new StringBuilder(512); GetPrivateProfileString(s, k, d, b, 512, Arquivo); return b.ToString(); }
+        static readonly Dictionary<string, string> memoria = new Dictionary<string, string>();   // antes de instalar nada é gravado na pasta do jogo
+        public static void Gravar(string s, string k, string v) { memoria[s + "|" + k] = v; Descarregar(); }
+        public static void Descarregar()
+        {
+            if (Jogo.Pasta == null || !Jogo.TemMod(Jogo.Pasta)) return;
+            try { if (!File.Exists(Arquivo)) File.WriteAllText(Arquivo, "", Encoding.Unicode); } catch (Exception) { return; }
+            foreach (var kv in memoria.ToList()) { var p = kv.Key.Split('|'); if (WritePrivateProfileString(p[0], p[1], kv.Value, Arquivo)) memoria.Remove(kv.Key); }
+        }
     }
 
     // Documentos\FIFA 14\fifasetup.ini: linhas "CHAVE = valor", sem seção, gravadas em ordem alfabética (igual ao fifaconfig).
     class FifaSetup
     {
         public readonly SortedDictionary<string, string> V = new SortedDictionary<string, string>(StringComparer.Ordinal);
-        public static string Arquivo { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), "FIFA 14", "fifasetup.ini"); } }
+        public static string Arquivo { get { return Path.Combine(Jogo.Documentos, "fifasetup.ini"); } }
 
         public static FifaSetup Ler()
         {

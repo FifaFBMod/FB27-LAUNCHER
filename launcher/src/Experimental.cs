@@ -1,4 +1,4 @@
-// Aba Experimental e janela sem borda: liga e desliga recursos pelos .ini dos plugins (plano v0.1, seção 4).
+﻿// Aba Experimental e janela sem borda: liga e desliga recursos pelos .ini dos plugins (plano v0.1, seção 4).
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -11,8 +11,8 @@ namespace FB27Launcher
         public string Depende; // chave de outra opção que precisa estar ligada
         public string Caminho { get { return Jogo.Em(Arquivo); } }
         public bool Existe { get { return File.Exists(Caminho); } }
-        public bool Ligada { get { return Config.LerIni(Caminho, Secao, Chave, Padrao ? "1" : "0").Trim() != "0"; } }
-        public void Gravar(bool v) { Config.GravarIni(Caminho, Secao, Chave, v ? "1" : "0"); }
+        public bool Ligada { get { return new Ini(Caminho).Ler(Secao, Chave, Padrao ? "1" : "0").Trim() != "0"; } }
+        public void Gravar(bool v) { var i = new Ini(Caminho); i.Por(Secao, Chave, v ? "1" : "0"); i.Gravar(); }
     }
 
     static class Experimental
@@ -49,7 +49,7 @@ namespace FB27Launcher
         {
             if (v && DxvkDisponivel && !DxvkLigado)
             {
-                if (File.Exists(DxvkDestino)) throw new IOException("Já existe outro d3d9.dll na pasta do jogo. Nada foi trocado.");
+                if (File.Exists(DxvkDestino)) throw new IOException(Textos.F("Já existe outro d3d9.dll na pasta do jogo. Nada foi trocado."));
                 File.Copy(DxvkOrigem, DxvkDestino);
             }
             if (!v && DxvkLigado) File.Delete(DxvkDestino);

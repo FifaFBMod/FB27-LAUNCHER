@@ -1,0 +1,14 @@
+[
+ {"versao":"0.1.2","data":"2026-12-22",
+  "pt":{"Abertura do jogo":["Melhora a abertura dos arquivos do mod quando outro programa interfere, caso em que a seleção de idioma aparecia sem as bandeiras","Se ainda não funcionar, o jogo mostra um aviso"]},
+  "en":{"Game start":["Better loading of the mod files when another program interferes, which could leave the language screen without flags","If it still fails, the game shows a message"]},
+  "es":{"Inicio del juego":["Mejora la apertura de los archivos del mod cuando otro programa interfiere, caso en que la selección de idioma aparecía sin banderas","Si aún no funciona, el juego muestra un aviso"]}},
+ {"versao":"0.1.1","data":"2026-12-18",
+  "pt":{"Competições":["Mundial Intercontinental em jogo único, com pênaltis em caso de empate","Brasileirão com 38 rodadas e sem jogos nas datas FIFA"],"Carreira":["Banco de reservas correto no Gerenciamento do time","O cursor não pula mais o jogador lesionado","Proposta de contrato não mostra mais \"Enviando\" sem ter enviado"],"Partida":["Menu de elenco corrigido para mandante e visitante"],"Interface e estabilidade":["Caixas de texto vazias não somem mais","Corrigido um travamento por falta de memória durante o jogo"]},
+  "en":{"Competitions":["Intercontinental Cup as a single match, with penalties after a draw","Brazilian league with 38 rounds and no games on FIFA dates"],"Career":["Correct bench in Team Management","The cursor no longer skips injured players","Contract offers no longer show \"Sending\" when nothing was sent"],"Match":["Squad menu fixed for home and away teams"],"Interface and stability":["Empty text boxes no longer disappear","Fixed a crash caused by low memory during play"]},
+  "es":{"Competiciones":["Intercontinental a partido único, con penales en caso de empate","Liga brasileña de 38 fechas y sin partidos en fechas FIFA"],"Carrera":["Banquillo correcto en Gestión del equipo","El cursor ya no salta al jugador lesionado","La oferta de contrato ya no muestra \"Enviando\" sin haber enviado"],"Partido":["Menú de plantilla corregido para local y visitante"],"Interfaz y estabilidad":["Las cajas de texto vacías ya no desaparecen","Corregido un cierre por falta de memoria durante el juego"]}},
+ {"versao":"0.1.0","data":"2026-12-18",
+  "pt":{"Lançamento":["Primeira versão pública do FB27, mod gratuito de futebol brasileiro para o FIFA 14"]},
+  "en":{"Release":["First public version of FB27, a free Brazilian football mod for FIFA 14"]},
+  "es":{"Lanzamiento":["Primera versión pública de FB27, mod gratuito de fútbol brasileño para FIFA 14"]}}
+]
