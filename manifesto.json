@@ -7,8 +7,8 @@
     "es": "FB27 0.1.3: corrige un caso en que el juego se cerraba solo al abrirse, justo después de la imagen de Messi."
   },
   "launcher": {
-    "versao": "0.1.0",
-    "pagina": "https://github.com/FifaFBMod/FB27-LAUNCHER/releases"
+    "versao": "0.2.0",
+    "pagina": "https://github.com/FifaFBMod/FB27-LAUNCHER/releases/latest/download/FB27Launcher.exe"
   },
   "discord": "https://discord.gg/HRBd222F2",
   "arquivos": [
