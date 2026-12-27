@@ -4,7 +4,7 @@
 
 **Mod de futebol brasileiro para o FIFA 14 (PC)**
 
-`v0.2 demo` · [Releases](https://github.com/FifaFBMod/FB27-LAUNCHER/releases) · [Roadmap](#roadmap)
+`v0.3 demo` · [Releases](https://github.com/FifaFBMod/FB27-LAUNCHER/releases) · [Roadmap](#roadmap)
 
 **Português** · [English](#english) · [Español](#español)
 
@@ -16,14 +16,14 @@
 > **Mod gratuito. Venda proibida.** Se você pagou por isto, foi enganado. Baixe só pelos links desta página.
 
 > [!NOTE]
-> Esta é a **v0.2 demo**. Ainda tem bugs. Encontrou um? Veja [como reportar](#reportar-um-bug): as correções chegam pelo próprio launcher.
+> Esta é a **v0.3 demo**. Ainda tem bugs. Encontrou um? Veja [como reportar](#reportar-um-bug): as correções chegam pelo próprio launcher.
 
 ## O que vem no FB27
 
-- **21 estádios brasileiros em 3D:** todos os da Série A 2027, com sol, chuva e tempestade.
+- **62 estádios brasileiros em 3D:** todos os da Série A 2027, estádios das Séries B e C e o Mané Garrincha, com sol, chuva, tempestade e neblina.
 - **Futebol brasileiro completo:** Séries A, B, C e D, estaduais, Copa do Brasil, Libertadores, Sul-Americana, Recopa e mais, com calendário próprio.
-- **Carreira refeita:** telas novas da carreira e da partida desenhadas por cima do jogo.
-- **Transmissão:** placar de TV, narração em português, placas de publicidade, técnicos à beira do campo e cantos da torcida.
+- **Carreira refeita:** telas próprias, compra parcelada, multa rescisória, pedidos à Direção e redes sociais em que o técnico responde.
+- **Transmissão:** placar de TV, três narrações (Villani na Globo, Cléber Machado na Record e Luisinho na CazéTV), placas de publicidade, técnicos à beira do campo e cantos da torcida.
 - **Uniformes da temporada:** os uniformes são gerados de novo a cada temporada da carreira.
 - **Visual atualizado:** faces, escudos e uniformes.
 - **Launcher próprio:** instala, atualiza e conserta o mod, com opções de vídeo e opções experimentais (VAR, narração, torcida, placas…).
@@ -35,7 +35,7 @@
 | Jogo | **FIFA 14 para PC original** (Origin / EA App) |
 | Sistema | Windows 10 ou 11, 64 bits |
 | Espaço livre | **25 GB** no disco do FIFA 14 |
-| Download | cerca de **10,6 GB** |
+| Download | cerca de **11,4 GB** |
 
 ## Instalar
 
@@ -52,15 +52,15 @@ Baixe só o launcher. Ele baixa e instala o resto.
 
 **Desinstalar:** no launcher, **Ferramentas** → **Desinstalar**. O FIFA 14 original volta e os saves ficam.
 
-## Atualizar da 0.1 para a 0.2
+## Atualizar para a 0.3
 
-1. Abra o seu launcher. Ele avisa que existe um launcher novo e abre a página para baixar.
-2. Baixe o `FB27Launcher.exe` novo, abra e escolha a pasta do jogo.
-3. Ele troca o launcher antigo e atualiza o mod. São 2,5 GB.
+**Tem a 0.2?** Abra o launcher e clique em **Atualizar e jogar**. São cerca de 6 GB. Deixe 10 GB livres.
 
-**A 0.2 precisa de uma carreira nova.** Seus saves não são apagados.
+**Ainda está na 0.1?** Abra o seu launcher. Ele avisa que existe um launcher novo e abre a página para baixar. Abra o `FB27Launcher.exe` novo e escolha a pasta do jogo.
 
-Das próximas vezes, o launcher procura as atualizações ao abrir e confere a assinatura digital de cada uma antes de instalar. A versão anterior fica guardada em **Ferramentas** → **Versão anterior**.
+**A 0.3 precisa de uma carreira nova.** Seus saves não são apagados.
+
+O launcher procura as atualizações ao abrir e confere a assinatura digital de cada uma antes de instalar. A versão anterior fica guardada em **Ferramentas** → **Versão anterior**.
 
 ## Roadmap
 
@@ -70,6 +70,7 @@ O FB27 vai ter duas versões completas, uma para cada metade da temporada. Até 
 |---|---|---|
 | **0.1 demo** | Primeira versão pública: futebol brasileiro e carreira refeita | ✅ Lançada em dezembro de 2026 |
 | **0.2 demo** | Estádios em 3D, clima e torcida | ✅ Lançada em dezembro de 2026 |
+| **0.3 demo** | Séries B e C, narrações e finanças da carreira | ✅ Lançada em dezembro de 2026 |
 | **0.x** | Correções dos bugs reportados e estabilidade | 🔧 Em andamento |
 | **1.0** | 1º semestre: América do Sul, competições que começam em janeiro | 🎯 Próxima versão completa |
 | **2.0** | 2º semestre: Europa, competições de julho e a nova temporada europeia | 📅 Depois da 1.0 |
@@ -91,6 +92,16 @@ O FB27 vai ter duas versões completas, uma para cada metade da temporada. Até 
 - [x] 25 segundas divisões estaduais, 10 copas estaduais e 215 clubes novos
 - [x] Olheiro da base em 211 países, Ranking da CBF e telas da carreira refeitas
 - [x] Instalador e launcher num programa só
+
+**✅ 0.3 demo (dezembro de 2026)**
+- [x] 41 estádios novos em 3D: Séries B e C e o Mané Garrincha, no total de 62
+- [x] Narração do Cléber Machado na Record e do Luisinho na CazéTV
+- [x] Compra parcelada, multa rescisória e contratos com tela própria
+- [x] Pedidos à Direção, com contraproposta e ultimato, e técnico respondendo nas redes sociais
+- [x] 111 uniformes de 44 clubes das Séries B e C e terceiro uniforme para todos os clubes
+- [x] 11 divisões estaduais e 114 clubes novos
+- [x] 537 faces refeitas e 83 escudos redesenhados
+- [x] Bola de cada competição, neblina e camisa que se move com o jogador
 
 **🔧 0.x: a demo evoluindo até a 1.0**
 - [ ] Correções dos bugs reportados, entregues pelo launcher
@@ -120,7 +131,7 @@ Não, é um falso positivo. O launcher não tem certificado pago, por isso algun
 Se o Windows apagar o arquivo, confira se você baixou desta página e restaure em **Segurança do Windows** → **Proteção contra vírus e ameaças** → **Histórico de proteção**.
 
 **Preciso começar uma carreira nova?**
-Sim. Carreiras da 0.1, de outros mods ou do jogo original não funcionam com a 0.2.
+Sim. Carreiras da 0.1, da 0.2, de outros mods ou do jogo original não funcionam com a 0.3.
 
 **Meus saves e o meu jogo original correm risco?**
 Não. O launcher guarda tudo o que troca, devolve no desinstalar e copia os saves antes de cada atualização. Ele também não distribui nem altera arquivos de ativação do jogo.
@@ -181,13 +192,13 @@ Abra o FB27 pelo launcher. Ele confere os arquivos do jogo que o mod precisa e r
 > **Free mod. Selling is forbidden.** If you paid for this, you were scammed. Only download from the links on this page.
 
 > [!NOTE]
-> This is **v0.2 demo**, and it still has bugs. Found one? See [how to report it](#report-a-bug); fixes arrive through the launcher.
+> This is **v0.3 demo**, and it still has bugs. Found one? See [how to report it](#report-a-bug); fixes arrive through the launcher.
 
 ### What FB27 brings
-- **21 Brazilian stadiums in 3D:** every 2027 Série A ground, with sun, rain and storms.
+- **62 Brazilian stadiums in 3D:** every 2027 Série A ground, stadiums from Série B and C and the Mané Garrincha, with sun, rain, storms and fog.
 - **Full Brazilian football:** Série A, B, C and D, state leagues, Copa do Brasil, Libertadores, Sul-Americana, Recopa and more, with its own calendar.
-- **Rebuilt career:** new career and match screens drawn over the game.
-- **Broadcast:** TV scoreboard, Portuguese commentary, adboards, coaches on the touchline and crowd chants.
+- **Rebuilt career:** its own screens, transfers paid in installments, release clauses, requests to the board and social media where the manager replies.
+- **Broadcast:** TV scoreboard, three Portuguese commentaries (Villani on Globo, Cléber Machado on Record and Luisinho on CazéTV), adboards, coaches on the touchline and crowd chants.
 - **Season kits:** kits are generated again every career season.
 - **Updated visuals:** faces, crests and kits.
 - **Own launcher:** installs, updates and repairs the mod, with video options and experimental options (VAR, commentary, crowd, adboards…).
@@ -198,7 +209,7 @@ Abra o FB27 pelo launcher. Ele confere os arquivos do jogo que o mod precisa e r
 | Game | **Original FIFA 14 for PC** (Origin / EA App) |
 | System | Windows 10 or 11, 64-bit |
 | Free space | **25 GB** on the FIFA 14 drive |
-| Download | about **10.6 GB** |
+| Download | about **11.4 GB** |
 
 ### Install
 
@@ -214,15 +225,15 @@ Download only the launcher. It downloads and installs the rest.
 
 **Uninstall:** in the launcher, **Tools** → **Uninstall**. The original FIFA 14 comes back and your saves stay.
 
-### Updating from 0.1 to 0.2
+### Updating to 0.3
 
-1. Open your launcher. It tells you there is a new launcher and opens the download page.
-2. Download the new `FB27Launcher.exe`, open it and choose the game folder.
-3. It replaces the old launcher and updates the mod. It is a 2.5 GB download.
+**On 0.2?** Open the launcher and click **Update and play**. It is about 6 GB. Keep 10 GB free.
 
-**0.2 needs a new career.** Your saves are not deleted.
+**Still on 0.1?** Open your launcher. It tells you there is a new launcher and opens the download page. Open the new `FB27Launcher.exe` and choose the game folder.
 
-From then on, the launcher checks for updates when it opens and verifies each one's digital signature before installing. The previous version is kept in **Tools** → **Previous version**.
+**0.3 needs a new career.** Your saves are not deleted.
+
+The launcher checks for updates when it opens and verifies each one's digital signature before installing. The previous version is kept in **Tools** → **Previous version**.
 
 ### Roadmap
 
@@ -232,6 +243,7 @@ FB27 will have two full versions, one for each half of the season. Until 1.0, th
 |---|---|---|
 | **0.1 demo** | First public release: Brazilian football and a rebuilt career | ✅ Released in December 2026 |
 | **0.2 demo** | 3D stadiums, weather and crowd | ✅ Released in December 2026 |
+| **0.3 demo** | Série B and C, commentaries and career finances | ✅ Released in December 2026 |
 | **0.x** | Fixes for reported bugs and stability | 🔧 In progress |
 | **1.0** | First half of the year: South America, competitions that start in January | 🎯 Next full version |
 | **2.0** | Second half of the year: Europe, July competitions and the new European season | 📅 After 1.0 |
@@ -253,6 +265,16 @@ FB27 will have two full versions, one for each half of the season. Until 1.0, th
 - [x] 25 state second divisions, 10 state cups and 215 new clubs
 - [x] Youth scouting in 211 countries, CBF ranking and rebuilt career screens
 - [x] Installer and launcher in a single program
+
+**✅ 0.3 demo (December 2026)**
+- [x] 41 new 3D stadiums: Série B, Série C and the Mané Garrincha, 62 in total
+- [x] Commentary by Cléber Machado on Record and Luisinho on CazéTV
+- [x] Installments, release clauses and contracts with their own screens
+- [x] Requests to the board, with counter-offers and ultimatums, and a manager who replies on social media
+- [x] 111 kits from 44 Série B and C clubs and a third kit for every club
+- [x] 11 state divisions and 114 new clubs
+- [x] 537 remade faces and 83 redrawn crests
+- [x] The right ball for each competition, fog and shirts that move with the player
 
 **🔧 0.x: the demo growing into 1.0**
 - [ ] Fixes for reported bugs, delivered through the launcher
@@ -281,7 +303,7 @@ No, it is a false positive. The launcher has no paid certificate, so some antivi
 If Windows removes the file, make sure you downloaded it from this page and restore it in **Windows Security** → **Virus & threat protection** → **Protection history**.
 
 **Do I need a new career?**
-Yes. Careers from 0.1, from other mods or from the original game do not work with 0.2.
+Yes. Careers from 0.1, from 0.2, from other mods or from the original game do not work with 0.3.
 
 **Are my saves and original game safe?**
 Yes. The launcher backs up everything it replaces, restores it on uninstall and copies your saves before each update. It does not ship or change game activation files.
@@ -323,13 +345,13 @@ See the [list above](#créditos).
 > **Mod gratuito. Prohibida la venta.** Si pagaste por esto, te estafaron. Descarga solo desde los enlaces de esta página.
 
 > [!NOTE]
-> Esta es la **v0.2 demo**, y todavía tiene errores. ¿Encontraste uno? Mira [cómo reportarlo](#reportar-un-error); las correcciones llegan por el launcher.
+> Esta es la **v0.3 demo**, y todavía tiene errores. ¿Encontraste uno? Mira [cómo reportarlo](#reportar-un-error); las correcciones llegan por el launcher.
 
 ### Qué trae FB27
-- **21 estadios brasileños en 3D:** todos los de la Série A 2027, con sol, lluvia y tormenta.
+- **62 estadios brasileños en 3D:** todos los de la Série A 2027, estadios de las Séries B y C y el Mané Garrincha, con sol, lluvia, tormenta y niebla.
 - **Fútbol brasileño completo:** Série A, B, C y D, estaduales, Copa do Brasil, Libertadores, Sudamericana, Recopa y más, con calendario propio.
-- **Carrera rehecha:** pantallas nuevas de carrera y de partido dibujadas sobre el juego.
-- **Transmisión:** marcador de TV, narración en portugués, vallas publicitarias, técnicos en la banda y cánticos de la afición.
+- **Carrera rehecha:** pantallas propias, compras a plazos, cláusula de rescisión, pedidos a la directiva y redes sociales donde el técnico responde.
+- **Transmisión:** marcador de TV, tres narraciones en portugués (Villani en Globo, Cléber Machado en Record y Luisinho en CazéTV), vallas publicitarias, técnicos en la banda y cánticos de la afición.
 - **Uniformes de temporada:** los uniformes se generan de nuevo en cada temporada de la carrera.
 - **Visual actualizado:** caras, escudos y uniformes.
 - **Launcher propio:** instala, actualiza y repara el mod, con opciones de video y opciones experimentales (VAR, narración, afición, vallas…).
@@ -340,7 +362,7 @@ See the [list above](#créditos).
 | Juego | **FIFA 14 para PC original** (Origin / EA App) |
 | Sistema | Windows 10 u 11, 64 bits |
 | Espacio libre | **25 GB** en el disco de FIFA 14 |
-| Descarga | unos **10,6 GB** |
+| Descarga | unos **11,4 GB** |
 
 ### Instalar
 
@@ -356,15 +378,15 @@ Descarga solo el launcher. Él descarga e instala el resto.
 
 **Desinstalar:** en el launcher, **Herramientas** → **Desinstalar**. Vuelve el FIFA 14 original y tus partidas se quedan.
 
-### Actualizar de la 0.1 a la 0.2
+### Actualizar a la 0.3
 
-1. Abre tu launcher. Avisa que hay un launcher nuevo y abre la página para descargarlo.
-2. Descarga el `FB27Launcher.exe` nuevo, ábrelo y elige la carpeta del juego.
-3. Reemplaza el launcher antiguo y actualiza el mod. Son 2,5 GB.
+**¿Tienes la 0.2?** Abre el launcher y haz clic en **Actualizar y jugar**. Son unos 6 GB. Deja 10 GB libres.
 
-**La 0.2 necesita una carrera nueva.** Tus partidas guardadas no se borran.
+**¿Todavía en la 0.1?** Abre tu launcher. Avisa que hay un launcher nuevo y abre la página para descargarlo. Abre el `FB27Launcher.exe` nuevo y elige la carpeta del juego.
 
-Desde entonces, el launcher busca actualizaciones al abrirse y revisa la firma digital de cada una antes de instalarla. La versión anterior queda guardada en **Herramientas** → **Versión anterior**.
+**La 0.3 necesita una carrera nueva.** Tus partidas guardadas no se borran.
+
+El launcher busca actualizaciones al abrirse y revisa la firma digital de cada una antes de instalarla. La versión anterior queda guardada en **Herramientas** → **Versión anterior**.
 
 ### Roadmap
 
@@ -374,6 +396,7 @@ FB27 tendrá dos versiones completas, una para cada mitad de la temporada. Hasta
 |---|---|---|
 | **0.1 demo** | Primera versión pública: fútbol brasileño y carrera rehecha | ✅ Publicada en diciembre de 2026 |
 | **0.2 demo** | Estadios en 3D, clima y afición | ✅ Publicada en diciembre de 2026 |
+| **0.3 demo** | Séries B y C, narraciones y finanzas de la carrera | ✅ Publicada en diciembre de 2026 |
 | **0.x** | Correcciones de los errores reportados y estabilidad | 🔧 En curso |
 | **1.0** | Primer semestre: Sudamérica, competiciones que empiezan en enero | 🎯 Próxima versión completa |
 | **2.0** | Segundo semestre: Europa, competiciones de julio y la nueva temporada europea | 📅 Después de la 1.0 |
@@ -395,6 +418,16 @@ FB27 tendrá dos versiones completas, una para cada mitad de la temporada. Hasta
 - [x] 25 segundas divisiones estaduales, 10 copas estaduales y 215 clubes nuevos
 - [x] Ojeador de la cantera en 211 países, Ranking de la CBF y pantallas de carrera rehechas
 - [x] Instalador y launcher en un solo programa
+
+**✅ 0.3 demo (diciembre de 2026)**
+- [x] 41 estadios nuevos en 3D: Séries B y C y el Mané Garrincha, 62 en total
+- [x] Narración de Cléber Machado en Record y de Luisinho en CazéTV
+- [x] Compras a plazos, cláusula de rescisión y contratos con pantalla propia
+- [x] Pedidos a la directiva, con contraoferta y ultimátum, y técnico que responde en las redes sociales
+- [x] 111 uniformes de 44 clubes de las Séries B y C y tercer uniforme para todos los clubes
+- [x] 11 divisiones estaduales y 114 clubes nuevos
+- [x] 537 caras rehechas y 83 escudos rediseñados
+- [x] El balón de cada competición, niebla y camisetas que se mueven con el jugador
 
 **🔧 0.x: la demo creciendo hasta la 1.0**
 - [ ] Correcciones de los errores reportados, entregadas por el launcher
@@ -423,7 +456,7 @@ No, es un falso positivo. El launcher no tiene certificado de pago, por eso algu
 Si Windows borra el archivo, confirma que lo descargaste de esta página y restáuralo en **Seguridad de Windows** → **Protección contra virus y amenazas** → **Historial de protección**.
 
 **¿Necesito una carrera nueva?**
-Sí. Las carreras de la 0.1, de otros mods o del juego original no funcionan con la 0.2.
+Sí. Las carreras de la 0.1, de la 0.2, de otros mods o del juego original no funcionan con la 0.3.
 
 **¿Mis partidas guardadas y el juego original están seguros?**
 Sí. El launcher guarda todo lo que reemplaza, lo devuelve al desinstalar y copia tus partidas antes de cada actualización. No distribuye ni cambia archivos de activación del juego.
